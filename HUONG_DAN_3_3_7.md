@@ -1,0 +1,2 @@
+# V3.3.7 Music & FX Balance
+Giữ nguyên đường nhạc và audit âm lượng V3.3.6. Thay giới hạn FX cứng bằng hệ số 1 - 0.5 × mức nhạc. Tắt mặc định tùy chọn giảm đỉnh FX bổ sung (-6 dB), có thể bật lại trong cài đặt. Các hiệu ứng đồng thời vẫn chia sẻ gain. Không bảo đảm tổng đỉnh tín hiệu không vượt ngưỡng vì YouTube và FX có đường phát riêng; cần thử loa thực tế, giảm FX nếu có rè hoặc nhạc bị nén trở lại. Build PKG qua workflow GitHub như trước.
